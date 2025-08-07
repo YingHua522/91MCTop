@@ -1,0 +1,29 @@
+MySQL:
+  driver: "com.mysql.cj.jdbc.Driver" # MySQL 8.0 如果是 MySQL 5.7 请使用 com.mysql.jdbc.Driver
+  url: "jdbc:mysql://localhost:3306/your_db" # 数据库地址
+  username: "your_username" # 数据库用户名
+  password: "your_password" # 数据库密码
+
+
+# 开启的那些分类
+LeaderType: # 分类
+  level: # 分类名称 MAP的key
+    ShowType: RANGER #显示模式 点击切换时时切换范围1-10 11-20.... 无GUI并且不储存
+    Display: "起床战争等级"
+    Title: "等级" # 第一行后面那些
+    Placeholder: "bw1058_stats_level"
+    Location: "world,-46.5,70,-35.5" #自己校准中心点....
+  kills:  # 分类名称 MAP的key
+    ShowType: GROUP  #显示模式 分组会储存设置的是那个模式
+    Title: "最终击杀"
+    location: "world,-60.5,70,-35.5" #世界,坐标
+    group: #当前设置的模式分组变量
+      1:
+        Display: "所有模式"
+        Placeholder: "bw1058_stats_total_kills"
+      2:
+        show: "4v4v4v4模式"
+        placeholder: "groupstats_4v4v4v4_kills"
+      3:
+        show: "单人模式"
+        placeholder: "groupstats_solo_kills"

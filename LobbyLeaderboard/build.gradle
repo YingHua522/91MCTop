@@ -1,0 +1,42 @@
+plugins {
+    id 'java'
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = "UTF-8"
+}
+
+group = 'cn.rin'
+version = '2.0.0-SNAPSHOT'
+
+repositories {
+    maven {
+        name = "aliyun-repo"
+        url = "https://maven.aliyun.com/repository/public"
+    }
+    maven {
+        name = "spigotmc-repo"
+        url = "https://hub.spigotmc.org/nexus/content/repositories/snapshots/"
+    }
+}
+
+dependencies {
+    compileOnly (fileTree(include: ['*.jar'], dir: 'libs'))
+    implementation(files("libs/HikariCP-4.0.3.jar"))
+    implementation(files("libs/slf4j-api-2.0.16.jar"))
+}
+
+test {
+    useJUnitPlatform()
+}
+
+processResources {
+    include('plugin.yml')
+    include('config.yml')
+}
+
+jar{
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+}

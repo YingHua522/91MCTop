@@ -1,0 +1,6 @@
+name: FunnyArenaPixelList
+version: '1.0-SNAPSHOT'
+main: cn.cyanbukkit.funnyArenaPixelList.FunnyArenaPixelList
+api-version: '1.21'
+authors: [ CyanBukkit ]
+description: VC版

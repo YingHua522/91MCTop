@@ -1,0 +1,8 @@
+name: 91MCTop
+version: "0.1"
+main: cn.cyanbukkit.leaderboard.cyanlib.launcher.CyanPluginLauncher
+description: An example plugin for CyanBukkit
+authors:
+  - CyanBukkit
+  - killer?
+website: https://cyanbukkit.cn

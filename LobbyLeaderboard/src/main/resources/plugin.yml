@@ -1,0 +1,7 @@
+name: LeaderBoard
+version: '2.0.0-SNAPSHOT'
+main: me.rin.leaderboard.LeaderBoard
+authors: [ AstralStudio ]
+description: "JNIEXPORT void JNICALL Java_me_rin_jni_main_HelloWorld(JNIEnv* env, jobject obj)"
+softdepend: [ MegaWallsLobby ]
+depend: [ ProtocolLib ]

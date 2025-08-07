@@ -1,0 +1,28 @@
+#MySQL-Hikari Version
+type: "BedWars"
+database:
+  host: "localhost"
+  port: 3306
+  username: "root"
+  password: "root"
+  database: "leaderboard"
+Holograms:
+  targetLength: 40
+  world: "world"
+  location:
+    kill:
+      x: 0.5
+      y: 106.5
+      z: 0.5
+    win:
+      x: 11.5
+      y: 106.5
+      z: 4.5
+    level:
+      x: 0.11.5
+      y: 106.5
+      z: -4.5
+    toggle:
+      x: 0.5
+      y: 103.5
+      z: 8.5

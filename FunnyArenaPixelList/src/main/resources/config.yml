@@ -1,0 +1,50 @@
+database:
+  host: "localhost"
+  port: 3306
+  database: "holograms"
+  username: "root"
+  password: "root"
+targetLength: 40
+#        %ajlb_lb_javascript_chengjiu_9_alltime_color%
+#        %ajlb_lb_javascript_chengjiu_9_alltime_name%
+#        %ajlb_lb_javascript_chengjiu_9_alltime_value%'
+papiType:
+  KILL_ALL:
+    id: 1
+    display_name: "所有模式"
+    mainPapi: "bw1058_stats_kills"
+    location:
+      world: "lobby"
+      x: 11.5
+      y: 106.5
+      z: 40.5
+#  SOLO:
+#    id: 2
+#    display_name: "单人"
+#    placeholder_kill: "bw1058_stats_kills_solo"
+#    placeholder_win: "bw1058_stats_wins_solo"
+#  DOUBLE:
+#    id: 3
+#    display_name: "双人"
+#    placeholder_kill: "bw1058_stats_kills_double"
+#    placeholder_win: "bw1058_stats_wins_double"
+#  THREE_THREE_THREE_THREE:
+#    id: 4
+#    display_name: "三人"
+#    placeholder_kill: "bw1058_stats_kills_3v3v3v3"
+#    placeholder_win: "bw1058_stats_wins_3v3v3v3"
+#  TEAM:
+#    id: 5
+#    display_name: "团队"
+#    placeholder_kill: "bw1058_stats_kills_4v4"
+#    placeholder_win: "bw1058_stats_wins_4v4"
+#  DREAM_TEAM:
+#    id: 6
+#    display_name: "梦幻团队"
+#    placeholder_kill: "bw1058_stats_kills_4v4v4v4"
+#    placeholder_win: "bw1058_stats_wins_4v4v4v4"
+#  DREAM_FOUR:
+#    id: 7
+#    display_name: "梦幻四人"
+#    placeholder_kill: "bw1058_stats_kills_dream4"
+#    placeholder_win: "bw1058_stats_wins_dream4"
